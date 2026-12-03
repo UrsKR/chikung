@@ -10,6 +10,9 @@ locations:
     phone: +49 172 5784025
     mail: qigong-diana@gmx.de
     web: https://borgentreich.centre-qigong.de
+  - name: Arja Nusser
+    zip: 34537
+    city: Bad Wildungen
   - name: Elvira Herbig
     zip: 36132
     city: Fürsteneck
@@ -42,6 +45,11 @@ locations:
     phone: +49 151 40312958
     mail: info@qigong-dinslaken.de
     web: http://centre-qigong-dinslaken.de
+  - name: Christina Salmon 
+    zip: 56459
+    city: Pottum
+    street: Waldstraße 25
+    mail: centre-qigong-westerwald@web.de
   - name: Alexander Schell
     zip: 63931
     city: Kirchzell
@@ -49,6 +57,12 @@ locations:
     phone: +49 9373 6345369
     mail: info@naturheilpraxis-schell.de
     web: https://qigong-miltenberg.de
+  - name: Doris Leidig 
+    zip: 69115
+    city: Heidelberg 
+    street: Kaiserstraße 62
+    phone: 0157/88123679
+    mail: doris.leidig@gmail.com
   - name: Joachim Doll-Grahm
     zip: 69234
     city: Dielheim 
@@ -74,20 +88,16 @@ locations:
     mail: praxis@logopaedie-raatschen.de
     web: https://centre-qigong-bretten.de
   - name: Centre Qi Gong Karlsruhe
+    street: Gartenstraße 7
     zip: 76131
     city: Karlsruhe
+    mail: team@centre-qigong-karlsruhe.de
+    web: https://centre-qigong-karlsruhe.de
   - name: Karen Maria Stau
     zip: 76135
     city: Karlsruhe    
     phone: +49 177 8182888
     mail: kwshk@gmx.de
-  - name: Anne-Grit Adam
-    zip: 76646
-    city: Bretten
-    street: Schubertweg 5
-    phone: +49 7251 9379712
-    mail: info@centre-qigong-bruchsal.de
-    web: https://centre-qigong-bruchsal.de
   - name: Franziska Bohnert
     zip: 79140
     city: Badenweiler

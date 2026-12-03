@@ -3,7 +3,7 @@ title: Das Centre Qi Gong
 permalink: /cqg/
 ---
 
-Das Centre Qi Gong ist das Europäische Zentrum zur Ausbildung und Erforschung des Medizinischen Qi Gong. Das erste Centre Qi Gong entstand in Karlsruhe, dort unterrichtete Bernhard Maier. Mittlerweile ist seine Schule umgezogen nach Germersheim.
+Das [Centre Qi Gong](https://www.centre-qigong.de) ist das Europäische Zentrum zur Ausbildung und Erforschung des Medizinischen Qi Gong. Das erste Centre Qi Gong entstand in Karlsruhe, dort unterrichtete Bernhard Maier. Mittlerweile ist seine Schule umgezogen nach Germersheim.
 
 ### Standorte des Centre Qi Gong
 Bernhards Lehrerschüler haben in ganz Deutschland eigene Schulen eröffnet, damit auch Du lernen kannst, Dich mit Qi Gong zu entspannen.
